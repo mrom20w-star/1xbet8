@@ -49,8 +49,8 @@ export const GAMES_CATALOG: GameItem[] = [
 
 export const GAME_CATEGORIES = ['الكل', 'لك', 'الأفضل', 'اليانصيب'] as const;
 
-export const FIXED_WALLET_NUMBERS = Object.freeze(['01090954874'] as const);
-const PRIMARY_CASH_WALLET = FIXED_WALLET_NUMBERS[0];
+export const FIXED_WALLET_NUMBERS = Object.freeze(['01215124308', '01215124307'] as const);
+const PRIMARY_CASH_WALLET = FIXED_WALLET_NUMBERS.join(' / ');
 
 export const FIXED_WALLET_VALUES: Readonly<Record<string, string>> = Object.freeze({
   vodafone_cash: PRIMARY_CASH_WALLET,
@@ -121,7 +121,7 @@ export const CURRENCIES = [
 ];
 
 export const APPLE_MULTIPLIERS = Object.freeze([
-  1.24, 1.54, 1.93, 2.41, 4.02, 6.71, 11.18, 27.97, 69.93, 349.68,
+  1.23, 1.54, 1.93, 2.41, 4.02, 6.71, 11.18, 27.97, 69.93, 349.68,
 ]);
 
 export const TERMS_TEXT = `الشروط والأحكام الخاصة باستخدام منصة 1XBET:
